@@ -1,0 +1,5 @@
+{
+  "name": "تطبيق ملاحظاتي",
+  "description": "تطبيق ملاحظات بسيط وسريع مع ميزة البحث، متوافق مع Vercel.",
+  "requestFramePermissions": []
+}
